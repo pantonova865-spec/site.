@@ -1,0 +1,254 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POLINA. | UI/IX Designer & Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Языковой переключатель -->
+    <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">POLINA.</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Главная</a></li>
+                <li><a href="#about" class="nav-link">Обо мне</a></li>
+                <li><a href="#services" class="nav-link">Услуги</a></li>
+                <li><a href="#pricing" class="nav-link">Цены</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Главный экран -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">YOUR UI/IX DESIGNER</span>
+                    <br>
+                    <span class="hero-subtitle">& FRONTEND DEVELOPER</span>
+                </h1>
+                <p class="hero-description">Дизайн, который продает. Код, который оживляет. Переводы, которые открывают миры.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn-primary">Узнать больше</a>
+                    <a href="#contact" class="btn-secondary">Let's contact →</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-shapes">
+                    <div class="shape shape1"></div>
+                    <div class="shape shape2"></div>
+                    <div class="shape shape3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">ОБО МНЕ</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>2 высших образования</h3>
+                    <p>Дизайн & Лингвистика (английский, китайский)</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Project Manager & Webdesigner</h3>
+                    <p>От идеи до реализации под ключ</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Умница и красавица</h3>
+                    <p>Создаю эстетику, которая конвертирует в прибыль</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">УСЛУГИ</h2>
+            <div class="services-grid">
+                <!-- Услуга 1 -->
+                <div class="service-card">
+                    <div class="service-number">01</div>
+                    <h3>Дизайн в Figma</h3>
+                    <p>Современный, продающий UI/UX дизайн. Интерактивные прототипы.</p>
+                    <div class="service-tag">Design</div>
+                </div>
+
+                <!-- Услуга 2 -->
+                <div class="service-card">
+                    <div class="service-number">02</div>
+                    <h3>Фронтенд разработка</h3>
+                    <p>Анимации, интерактив, "оживляем" дизайн. Чистый, быстрый код.</p>
+                    <div class="service-tag">Development</div>
+                </div>
+
+                <!-- Услуга 3 -->
+                <div class="service-card">
+                    <div class="service-number">03</div>
+                    <h3>Перевод сайтов</h3>
+                    <p>Английский и китайский. Профессиональная адаптация контента.</p>
+                    <div class="service-tag">Translation</div>
+                    <button class="demo-btn" onclick="toggleLanguageDemo()">
+                        <i class="fas fa-globe"></i> Демо перевода
+                    </button>
+                </div>
+
+                <!-- Услуга 4 -->
+                <div class="service-card">
+                    <div class="service-number">04</div>
+                    <h3>Вёрстка перевода</h3>
+                    <p>Интеграция мультиязычности в ваш сайт. RTL поддержка.</p>
+                    <div class="service-tag">Integration</div>
+                </div>
+
+                <!-- Услуга 5 -->
+                <div class="service-card highlight">
+                    <div class="service-number">05</div>
+                    <h3>Сайт под ключ</h3>
+                    <p>Полный цикл: дизайн → разработка → перевод → запуск.</p>
+                    <div class="service-tag">Full Cycle</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Демо перевода -->
+    <div id="language-demo" class="language-demo">
+        <div class="demo-content">
+            <button class="close-demo" onclick="toggleLanguageDemo()">×</button>
+            <h3>Демо перевода</h3>
+            <div class="demo-text" id="demo-text">
+                Этот текст изменится на выбранный язык. Профессиональный перевод увеличивает аудиторию в 3 раза.
+            </div>
+            <div class="demo-buttons">
+                <button class="demo-lang-btn" onclick="changeDemoText('ru')">Русский</button>
+                <button class="demo-lang-btn" onclick="changeDemoText('en')">English</button>
+                <button class="demo-lang-btn" onclick="changeDemoText('zh')">中文</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Прайс -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">ЦЕНЫ</h2>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>Базовый</h3>
+                    <div class="price">от 15 000₽</div>
+                    <ul class="price-features">
+                        <li>Дизайн в Figma</li>
+                        <li>Адаптивная верстка</li>
+                        <li>1 язык</li>
+                        <li>Срок: 5 дней</li>
+                    </ul>
+                    <button class="btn-primary">Выбрать</button>
+                </div>
+
+                <div class="price-card popular">
+                    <div class="popular-badge">Популярно</div>
+                    <h3>Бизнес</h3>
+                    <div class="price">от 35 000₽</div>
+                    <ul class="price-features">
+                        <li>Дизайн + разработка</li>
+                        <li>Анимации и интерактив</li>
+                        <li>2 языка</li>
+                        <li>Срок: 10 дней</li>
+                    </ul>
+                    <button class="btn-primary">Выбрать</button>
+                </div>
+
+                <div class="price-card">
+                    <h3>Премиум</h3>
+                    <div class="price">от 60 000₽</div>
+                    <ul class="price-features">
+                        <li>Сайт под ключ</li>
+                        <li>Все языки</li>
+                        <li>SEO оптимизация</li>
+                        <li>Поддержка 1 месяц</li>
+                    </ul>
+                    <button class="btn-primary">Выбрать</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">КОНТАКТЫ</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Готовы сделать ваш проект идеальным?</h3>
+                    <div class="contact-items">
+                        <a href="mailto:hello@maya.design" class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@maya.design</span>
+                        </a>
+                        <a href="https://t.me/maya_design" class="contact-item">
+                            <i class="fab fa-telegram"></i>
+                            <span>@maya_design</span>
+                        </a>
+                        <a href="https://www.instagram.com/maya.design/" class="contact-item">
+                            <i class="fab fa-instagram"></i>
+                            <span>@maya.design</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <input type="text" placeholder="Ваше имя" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Расскажите о вашем проекте..." rows="4"></textarea>
+                        <button type="submit" class="btn-dynamic">
+                            <span>Let's contact</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 Maya. All Rights Reserved</p>
+            <div class="footer-links">
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Условия использования</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
